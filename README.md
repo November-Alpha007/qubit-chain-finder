@@ -1,6 +1,6 @@
 **Where to put an error correcting code on a quantum chip**
 
-Qiskit Fall Fest PNC 2026 - Project Submission
+Qiskit Fall Fest 2026 - Project Submission
 
 Project Title: Finding the best qubits on IBM Brisbane for a 3-qubit repetition code
 
