@@ -1,0 +1,41 @@
+Device: fake_brisbane (127 qubits)
+Idle (memory) time: 5.0 us,  shots per circuit: 4000
+Chains tested: 342
+
+Best chain:   84-83-92-102-103   logical error 0.17%  (re-tested, 40000 shots)
+Median chain:                     logical error 0.66%
+Worst chain:  25-24-34-43-42   logical error 12.24%
+Worst / best ratio: 72.5x
+Chain 0-1-2-3-4 ranks 140 of 342 (0.55%)
+
+Best single unprotected qubit: q15  error 1.40%
+Median unprotected qubit error: 3.11%
+Chains that beat the best single qubit: 287 of 342
+Chains that beat the median single qubit: 325 of 342
+
+Calibration-only estimate vs simulation: Spearman rho = 0.96
+Chain picked by the estimate: 84-83-92-102-103, ranks 1 in simulation
+
+Top 20 re-tested with 40000 shots (final order, sweep value -> re-test value):
+   1. 84-83-92-102-103       sweep #1   0.11%  ->  0.17%
+   2. 92-102-103-104-105     sweep #2   0.11%  ->  0.20%
+   3. 92-102-103-104-111     sweep #3   0.12%  ->  0.20%
+   4. 12-17-30-31-32         sweep #16  0.25%  ->  0.20%
+   5. 61-62-63-64-65         sweep #7   0.21%  ->  0.23%
+   6. 33-39-40-41-53         sweep #17  0.25%  ->  0.25%
+   7. 13-12-17-30-29         sweep #6   0.21%  ->  0.25%
+   8. 8-9-10-11-12           sweep #19  0.25%  ->  0.26%
+   9. 10-11-12-17-30         sweep #9   0.22%  ->  0.26%
+  10. 84-83-92-102-101       sweep #5   0.19%  ->  0.27%
+  11. 122-123-124-125-126    sweep #4   0.15%  ->  0.27%
+  12. 40-41-53-60-59         sweep #18  0.25%  ->  0.28%
+  13. 63-64-65-66-73         sweep #10  0.23%  ->  0.29%
+  14. 103-104-111-122-121    sweep #8   0.21%  ->  0.29%
+  15. 64-65-66-73-85         sweep #12  0.24%  ->  0.31%
+  16. 103-102-101-100-110    sweep #13  0.24%  ->  0.32%
+  17. 39-40-41-53-60         sweep #20  0.26%  ->  0.32%
+  18. 116-117-118-119-120    sweep #11  0.23%  ->  0.32%
+  19. 120-121-122-123-124    sweep #15  0.24%  ->  0.33%
+  20. 111-122-123-124-125    sweep #14  0.24%  ->  0.37%
+
+Run time: 31 s
