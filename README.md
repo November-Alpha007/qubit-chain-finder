@@ -140,4 +140,4 @@ Files:
 1. Qiskit documentation: https://docs.quantum.ibm.com/
 2. Qiskit Aer: https://qiskit.github.io/qiskit-aer/
 3. Nielsen and Chuang, Quantum Computation and Quantum Information, Chapter 10 (error correction)
-4. Hackathon guide: https://github.com/Dhakal-Unique/hackathon-2026-qff
+4. P. Murali, J. M. Baker, A. Javadi-Abhari, F. T. Chong and M. Martonosi, Noise-Adaptive Compiler Mappings for Noisy Intermediate-Scale Quantum Computers, ASPLOS 2019. https://arxiv.org/abs/1901.11054
